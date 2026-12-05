@@ -6,7 +6,7 @@ GitHub Pages 的用户站点，对应 <https://airdiode.github.io/>。
 主页只做一件事：**罗列产品**，不写总结也不写分析。
 
 - 题头：一句「欢迎来到 JIANG HUI 的产品集」，下面两个入口——GitHub 与个人官网 godar.cn
-- 产品：四行清单（`.product-list`），每行是图标 + 名称 + 类型标签 + 一句说明 + 箭头；
+- 产品：五行清单（`.product-list`），每行是图标 + 名称 + 类型标签 + 一句说明 + 箭头；
   类型标签 `.pl-tag.pl-type`（App / 网页 / 硬件），语言标签 `.pl-tag`（英文页的中文项目标「中文」）
 - 联系（`#contact`）：邮箱 + 小红书二维码（`assets/xhs-qr.png`，码指向 `xhslink.com/m/8WSrYCLF1yk`）
 - 页脚：一行版权与链接
@@ -16,6 +16,7 @@ GitHub Pages 的用户站点，对应 <https://airdiode.github.io/>。
 | 孤云 Guyun | `/Guyun/`（仓库 `airdiode/Guyun`） |
 | 风雨如磐 | `/Fengyu/`（仓库 `airdiode/Fengyu`） |
 | 百年账本 | `/ledger/`（风雨如磐的配套子项目） |
+| ESP32 选板器 | `/esp32-board-finder/`（仓库 `airdiode/esp32-board-finder`） |
 | Quileg STM32 | `/Quileg-STM32/`（仓库 `airdiode/Quileg-STM32`） |
 
 加一个产品：在 `<ul class="product-list">` 里复制一个 `<li>`，填名称、一句说明和链接即可；
@@ -33,6 +34,7 @@ assets/og-en.png  英文分享卡片图
 assets/guyun-icon.png   孤云的应用图标
 assets/fengyu-mark.svg  风雨如磐的标志
 assets/ledger-mark.svg  百年账本的标志
+assets/board-finder-mark.svg ESP32 选板器的标志
 assets/quileg-stm32.svg Quileg STM32 的图标
 assets/xhs-qr.png       小红书二维码（带中心 logo 的官方码，320px）
 og.html           og.png 的源文件，用浏览器截图得到，不对外链接
